@@ -15,18 +15,22 @@ Terminologisesti luokassa ominaisuuksia kutsutaan kentiksi (field) ja vasta luok
 Kun luokkaan tai ylipäänsä C#-ohjelmaan määritellään ominaisuuksia ne ovat muuttujia (variable). Käännettävissä ohjelmointikielissä muuttujien tietotyyppi on määriteltävä (type definition) ennen kuin muuttujalle annetaan arvo. Useimmissa tulkkikielissä tyyppi määräytyy silloin, kun muuttujalle annetaan arvo (set value).
 
 ## Yksinkertaiset tietotyypit
+Silloin, kun muuttujaan voidaan sijoittaa kerrallaan vain yksi arvo, puhutaan yksinkertaisista tietotyypeistä (simple data type). C#-ohjelmointikielen tärkeimmät yksinkertaiset tietotyypit ilmenevät seuraavasta taulukosta:
 
 | Englanti | Suomi | Käyttötarkoitus
 |---|---|---|
-int | kokonaisluku 32 bittiä, mukana etumerkki | Numerot ilman desimaaliosaa, esim.  5, 
-long | kokonaisluku 64 bittiä, mukana etumerkki | 894558945748762689234
-char | kirjain | Yksittäinen merkki, esim. "k", huomaa kirjoitusasun lainausmerkit
-string | merkkijono | Useammasta kirjaimesta koostuva teksti, esim. "Mika" voidaan myös käyttää puolilainausmerkkejä tarvittaessa, esim 'Mika "Kyylä" Vainio' suositeltavaa on kuitenkin käyttää täysiä lainausmerkkejä "Mika's favourite language is Python"
-bool | totuusarvo | Boolen algebran totuusarvot true (tosi) ja false (epätosi)
-decimal | desimaaliluku|  suuri numeerinen tarkkuus max 29 numeroa
-float | perustarkkuuden liukuluku| tarkkuus max 9 numeroa
+int | kokonaisluku 32 bittiä, mukana etumerkki | Numerot ilman desimaaliosaa, esim.  `5`, 
+long | kokonaisluku 64 bittiä, mukana etumerkki | `894558945748762689234`
+char | kirjain | Yksittäinen merkki, esim. `"k"`, huomaa kirjoitusasun lainausmerkit
+string | merkkijono | Useammasta kirjaimesta koostuva teksti, esim. `"Mika"` voidaan myös käyttää puolilainausmerkkejä tarvittaessa, esim `'Mika "Kyylä" Vainio'` suositeltavaa on kuitenkin käyttää täysiä lainausmerkkejä `"Mika's favourite language is Python"`
+bool | totuusarvo | Boolen algebran totuusarvot `true` (tosi) ja `false` (epätosi)
+decimal | desimaaliluku|  suuri numeerinen tarkkuus max 29 numeroa, esim. `36.9834537464372`
+float | perustarkkuuden liukuluku| tarkkuus max 9 numeroa, esim. `36.25`
 double | kaksoistarkkuuden liukuluku | tarkkuus max 17 numeroa
 
 > :bulb: Kokonaislukuja on useita. Jos haluaa pelkästään positiivisia lukuja voi lisätä tietotyypin eteen u-kirjaimen (unsigned, etumerkitön). Tämän eteen voi vielä lisätä n-kirjaimen (native), jolloin saadaan käyttöjärjestelmän maksimi.
 
 Täydellinen dokumentaatio löytyy: https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/value-types
+
+## Rakenteelliset tietotyypit
+Yksinkertaisia tietotyyppejä käytettäessä muuttujaan saattoi tallentaa yhden arvon kerrallaan. Usein kuitenkin haluttaisiin sijoittaa muuttujaan useampia arvoja. Tällöin puhutaan rakenteellisista tietotyypeistä (structured data type).
