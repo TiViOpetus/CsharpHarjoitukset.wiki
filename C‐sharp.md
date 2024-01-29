@@ -50,7 +50,5 @@ sukunimi = "Jäynä";
 ika = 32;
 ```
 
-
-
-
 ### Näkyvyys
+Muuttujaa voidaan käyttää sen **näkyvyysalueella** (scope). Näkyvyyttä säädellään pääasiassa ohjelman lohkorakenteen perusteella (variable scope) sekä erilaisten saantimääreiden (access modifier) avulla. Lisäksi käytettävissä ovat nimiavaruudet (name space) joiden avulla muuttujia voidaan suojata tahattomalta ylikirjoittamiselta. Seuraavissa esimerkissä on tärkeimmät lohkomääritykset ja saantimääreet.
