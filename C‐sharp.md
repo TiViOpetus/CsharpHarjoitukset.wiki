@@ -3,7 +3,7 @@ C# on C-kielten perheeseen kuuluva käännettävä ohjelmointikieli. Se on raken
 
 C#:lla voi luoda **konsolisovelluksia** (console application) ja graafisella käyttöliittymällä varustettuja ohjelmia (GUI applications, GUI = Graphical User Interface). Windows-ekosysteemissä käytetään kahta eri työvälinettä **Windows Forms** perinteisiin toimistosovelluksiin Windows-alustalle ja **Windows Presentation Foundation** (WPF), joka mahdollistaa sovellusten käyttöliittymien rakentamisen eri käyttöjärjestelmille.
 
-C# on **oliokieli** (Object Oriented Programming, OOP). Siinä kaikki ohjelmointi tehdään **luokkien** (class) avulla. Ne ovat myöhemmin muodostettavien olioiden malleja. Olioilla on **ominaisuuksia* (property) ja **metodeja** (method). Esim. voimme määritellä luokan ihmiselle ja määritellä, että hänellä on ominaisuuksia, kuten:
+C# on **oliokieli** (Object Oriented Programming, OOP). Siinä kaikki ohjelmointi tehdään **luokkien** (class) avulla. Ne ovat myöhemmin muodostettavien olioiden malleja. Olioilla on **ominaisuuksia** (property) ja **metodeja** (method). Esim. voimme määritellä luokan ihmiselle ja määritellä, että hänellä on ominaisuuksia, kuten:
 
 * ikä
 * pituus
@@ -28,9 +28,10 @@ decimal | desimaaliluku|  suuri numeerinen tarkkuus max 29 numeroa, esim. `36.98
 float | perustarkkuuden liukuluku| tarkkuus max 9 numeroa, esim. `36.25`
 double | kaksoistarkkuuden liukuluku | tarkkuus max 17 numeroa
 
-> :bulb: Kokonaislukuja on useita. Jos haluaa pelkästään positiivisia lukuja voi lisätä tietotyypin eteen u-kirjaimen (unsigned, etumerkitön). Tämän eteen voi vielä lisätä n-kirjaimen (native), jolloin saadaan käyttöjärjestelmän maksimi.
+> :bulb: Kokonaislukutyypeistä on useita variaatioita. Jos haluaa pelkästään positiivisia lukuja voi lisätä tietotyypin eteen u-kirjaimen (unsigned, etumerkitön). Tämän eteen voi vielä lisätä n-kirjaimen (native), jolloin saadaan käyttöjärjestelmän maksimi.
 
 Täydellinen dokumentaatio löytyy: https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/value-types
 
 ## Rakenteelliset tietotyypit
 Yksinkertaisia tietotyyppejä käytettäessä muuttujaan saattoi tallentaa yhden arvon kerrallaan. Usein kuitenkin haluttaisiin sijoittaa muuttujaan useampia arvoja. Tällöin puhutaan rakenteellisista tietotyypeistä (structured data type).
+
