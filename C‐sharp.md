@@ -53,17 +53,17 @@ Console.WriteLine("Jonnen " + kurssit[0] + "-kurssin arvosana oli " + arvosanat[
 arvosanat[2] = 5;
 ```
 
-Edellisessä esimerkissä käytettiin kahta yksiulotteista vektoria. Vektorissa voi olla useampia ulottuvuuksia. 2-ulotteinen (2 dimensional, 2D) vektori muodostaa taulukon. Seuraavassa esimerkissä on esimerkki kahden rivin (row) ja kolmen sarakkeen (column) taulukosta (table).
+Edellisessä esimerkissä käytettiin kahta yksiulotteista vektoria. Vektorissa voi olla useampia ulottuvuuksia. 2-ulotteinen (2 dimensional, 2D) vektori muodostaa **taulukon**. Seuraavassa esimerkissä on esimerkki kahden rivin (row) ja kolmen sarakkeen (column) taulukosta (table).
 
 ```csharp
 // Define and initialize 2D array with 2 rows and 3 columns
 int[,] taulukko = new int[2,3] {{1, 3, 5}, {2, 4, 6}};
-Console.Writeline("2 rivin kolmannen sarakkeen arvo on " + taulukko[1,2]);
+Console.WriteLine("2 rivin kolmannen sarakkeen arvo on " + taulukko[1,2]);
 
 ``` 
 Huomaa, että vektorien indeksit alkavat aina `0`:sta. Ensimmäinen rivi on siis rivi 0.
 
-Kääntäjästä johtuen vektoreiden koko määritellään etukäteen, jotta tiedetään kuinka paljon muistia vektoria varten pitää varata. Joskus halutaan käyttää muissa kielissä suosittuja listoja (list). Listat vaativat lisäkirjaston lataamisen ohjelman alkuun: `using System.Collections.Generic;`
+Kääntäjästä johtuen vektoreiden koko määritellään etukäteen, jotta tiedetään kuinka paljon muistia vektoria varten pitää varata. Joskus halutaan käyttää muissa kielissä suosittuja **listoja** (list). Listat vaativat lisäkirjaston lataamisen ohjelman alkuun: `using System.Collections.Generic;`. Tämä kirjasto tulee yleensä sovelluksen runkoon automaattisesti Visual Studiota käytettäessä. Kirjasto mahdollistaa yleisempien rakenteellisten tietotyyppien muodostamisen.
 
 Listaa käytettäessä voi määritellä listan jäsenten määrän tai antaa sen määräytyä tarpeen mukaan. Jos jäsenten määrän asettaa alun perin liian pieneksi, kääntäjä osaa kuitenkin kasvattaa listan kokoa automaattisesti. Listaan voidaan lisätä ja siitä poistaa jäseniä `List`-luokan metodien avulla:
 
@@ -78,9 +78,36 @@ kurssiLista.Add("Työpaikkaohjaajaksi valmentautuminen");
 
 // Remove values from the list
 kurssiLista.Remove("Työpaikkaohjaajaksi valmentautuminen");
-kurssiLista.RemoveAt(1);
+kurssiLista.RemoveAt(1);`
+```
 
+Toinen merkittävä perinteinen tietorakenne (data structure) on **pino** (stack). Sen ideana on se, että viimeksi pinoon lisätty arvo saadaan sieltä ensimmäisenä ulos. Tämä on ns. LIFO-rakenne (Last In, First Out). Seuraavassa esimerkissä rakennetaan pino:
 
+```csharp
+// Create a stack for a sandwich
+Stack<string> sampyla = new Stack<string>();
+
+// Add ingredients
+sampyla.Push("Ruissämpylä");
+sampyla.Push("Voita");
+sampyla.Push("Kinkkuviipale");
+sampyla.Push("Juustosiivu");
+sampyla.Push("Suolakurkkua");
+sampyla.Push("Sipulia");
+
+// Check what's been added last
+Console.WriteLine("Päälimmäisenä on " + sampyla.Peek());
+
+// Does it contain onion which makes me feel sick
+Console.WriteLine("Sisältää sipulia? " + sampyla.Contains("Sipulia"));
+
+// Remove the topmost ingredient ie. onion
+sampyla.pop();
+
+// What's now the topmost item?
+Console.WriteLine("Päälimmäisenä on " + sampyla.Peek());
+
+```
 ## Muuttujat
 Ohjelmistossa olioiden ominaisuudet ja joissain tilanteissa myös muita tietoja tallennetaan muuttujiin. Yksinkertaisemmissa tulkkeihin perustuvissa ohjelmointikielissä muuttuja luodaan **sijoituslauseessa** määrittelemällä muuttujan nimi ja antamalla sille arvo. Esimerkiksi **Python**-kielessä muuttuja voitaisiin luoda seuraavasti:
 `sukunimi = "Keckelberg"`. Muuttujan tietotyyppi määrittyy sille annettavan arvon perusteella. Sitä ei erikseen määritellä ja arvo on pakollinen. Kääntäjää käyttävissä kielissä muuttujan tietotyyppi on erikseen määriteltävä, eikä muuttujalle välttämättä heti anneta arvoa. C#-kielessä muuttuja voidaan ensin **esitellä** (declare variable) ja antaa sille arvo (assign value) vasta myöhemmin.
