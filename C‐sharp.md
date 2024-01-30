@@ -108,6 +108,40 @@ sampyla.pop();
 Console.WriteLine("Päälimmäisenä on " + sampyla.Peek());
 
 ```
+Silloin, kun halutaan säilyttää alkuperäinen järjestys, käytetään **jonoa** (queue), joka puolestaan on FIFO-rakenne (First In, First Out).
+
+```csharp
+// Define a new queue
+Queue<string> ruokajono = new Queue<string>();
+
+// Students are rushing to dining room
+ruokajono.Enqueue("Jonne");
+ruokajono.Enqueue("Assi");
+ruokajono.Enqueue("Jakke");
+
+// First who is being served is
+Console.WriteLine("Ja nyt ruokaa saa " + ruokajono.Dequeue());
+
+// Is Jonne still in the queue
+Console.WriteLine("Jonne on jonossa? " + ruokajono.Contains("Jonne"));
+
+```
+
+**Avain-arvo-parit** (key-value pair) eli **sanakirjat** (dictionary) ovat tärkeä osa sovelluskehitystä. Seuraavassa esimerkissä on sanakirja, joka yhdistää kokonaisluvun sitä vastaavaan arvioon mielipiteestä:
+
+```csharp
+Dictionary<int, string> mielipide = new Dictionary<int, string>(){
+  {0, "Täysin eri mieltä"},
+  {1, "En ota kantaa"},
+  {2, "Täysin samaa mieltä"}
+};
+
+Console.WriteLine("Valintasi 1 tarkoitti: " + mielipide[1])
+
+```
+**Hajautustaulu** (Hashtable) on toinen ratkaisu sanakirjojen rakentamiseen. Lisäksi käytettävänämme on muitakin rakenteellisia tietotyyppejä, joihin tutustumme tarkemmin myöhemmässä vaiheessa kurssia.
+
+
 ## Muuttujat
 Ohjelmistossa olioiden ominaisuudet ja joissain tilanteissa myös muita tietoja tallennetaan muuttujiin. Yksinkertaisemmissa tulkkeihin perustuvissa ohjelmointikielissä muuttuja luodaan **sijoituslauseessa** määrittelemällä muuttujan nimi ja antamalla sille arvo. Esimerkiksi **Python**-kielessä muuttuja voitaisiin luoda seuraavasti:
 `sukunimi = "Keckelberg"`. Muuttujan tietotyyppi määrittyy sille annettavan arvon perusteella. Sitä ei erikseen määritellä ja arvo on pakollinen. Kääntäjää käyttävissä kielissä muuttujan tietotyyppi on erikseen määriteltävä, eikä muuttujalle välttämättä heti anneta arvoa. C#-kielessä muuttuja voidaan ensin **esitellä** (declare variable) ja antaa sille arvo (assign value) vasta myöhemmin.
@@ -125,3 +159,5 @@ ika = 32;
 
 ### Näkyvyys
 Muuttujaa voidaan käyttää sen **näkyvyysalueella** (scope). Näkyvyyttä säädellään pääasiassa ohjelman lohkorakenteen perusteella (variable scope) sekä erilaisten saantimääreiden (access modifier) avulla. Lisäksi käytettävissä ovat nimiavaruudet (name space) joiden avulla muuttujia voidaan suojata tahattomalta ylikirjoittamiselta. Seuraavissa esimerkissä on tärkeimmät lohkomääritykset ja saantimääreet.
+
+
