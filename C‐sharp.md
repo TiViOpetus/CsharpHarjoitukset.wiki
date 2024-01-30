@@ -35,7 +35,7 @@ double | kaksoistarkkuuden liukuluku | tarkkuus max 17 numeroa
 Täydellinen dokumentaatio löytyy: https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/value-types
 
 ## Rakenteelliset tietotyypit
-Yksinkertaisia tietotyyppejä käytettäessä muuttujaan saattoi tallentaa yhden arvon kerrallaan. Usein kuitenkin haluttaisiin sijoittaa muuttujaan useampia arvoja. Tällöin puhutaan rakenteellisista tietotyypeistä (structured data type). Tärkein rakenteellinen tietotyyppi on olio. Niiden lisäksi **vektorit** (array) mahdollistavat useamman arvon tallentamisen samaan muuttujaan. Toisin kuin useimmissa tulkkia käyttävissä kielissä, vektorin kaikkien **alkioiden** (element) on oltava samaa tietotyyppiä. 
+Yksinkertaisia tietotyyppejä käytettäessä muuttujaan saattoi tallentaa yhden arvon kerrallaan. Usein kuitenkin haluttaisiin sijoittaa muuttujaan useampia arvoja. Tällöin puhutaan rakenteellisista tietotyypeistä (structured data type). Tärkein rakenteellinen tietotyyppi on olio. Niiden lisäksi **vektorit** (array) mahdollistavat useamman arvon tallentamisen samaan muuttujaan. Toisin kuin useimmissa tulkkia käyttävissä kielissä, vektorin kaikkien **alkioiden** (element) on oltava samaa tietotyyppiä. C# on erittäin vahvasti oliokieli, jossa vektorit luodaan samalla `new`-komennolla kuin oliotkin.
 
 ```csharp
 // Declare an array of course names and scores
@@ -51,6 +51,34 @@ Console.WriteLine("Jonnen " + kurssit[0] + "-kurssin arvosana oli " + arvosanat[
 
 // Change the value of an array
 arvosanat[2] = 5;
+```
+
+Edellisessä esimerkissä käytettiin kahta yksiulotteista vektoria. Vektorissa voi olla useampia ulottuvuuksia. 2-ulotteinen (2 dimensional, 2D) vektori muodostaa taulukon. Seuraavassa esimerkissä on esimerkki kahden rivin (row) ja kolmen sarakkeen (column) taulukosta (table).
+
+```csharp
+// Define and initialize 2D array with 2 rows and 3 columns
+int[,] taulukko = new int[2,3] {{1, 3, 5}, {2, 4, 6}};
+Console.Writeline("2 rivin kolmannen sarakkeen arvo on " + taulukko[1,2]);
+
+``` 
+Huomaa, että vektorien indeksit alkavat aina `0`:sta. Ensimmäinen rivi on siis rivi 0.
+
+Kääntäjästä johtuen vektoreiden koko määritellään etukäteen, jotta tiedetään kuinka paljon muistia vektoria varten pitää varata. Joskus halutaan käyttää muissa kielissä suosittuja listoja (list). Listat vaativat lisäkirjaston lataamisen ohjelman alkuun: `using System.Collections.Generic;`
+
+Listaa käytettäessä voi määritellä listan jäsenten määrän tai antaa sen määräytyä tarpeen mukaan. Jos jäsenten määrän asettaa alun perin liian pieneksi, kääntäjä osaa kuitenkin kasvattaa listan kokoa automaattisesti. Listaan voidaan lisätä ja siitä poistaa jäseniä `List`-luokan metodien avulla:
+
+```
+// Define and initialize an empty list with 3 items
+List<string> kurssiLista = new List<string>(3);
+
+// Add values to the list
+kurssiLista.Add("Sovelluksen toteuttaminen komponenttikirjastolla");
+kurssiLista.Add("Sulautetun järjestelmän toteuttaminen");
+kurssiLista.Add("Työpaikkaohjaajaksi valmentautuminen");
+
+// Remove values from the list
+kurssiLista.Remove("Työpaikkaohjaajaksi valmentautuminen");
+kurssiLista.RemoveAt(1);
 
 
 ## Muuttujat
