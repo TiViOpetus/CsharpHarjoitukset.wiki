@@ -141,6 +141,9 @@ Console.WriteLine("Valintasi 1 tarkoitti: " + mielipide[1])
 ```
 **Hajautustaulu** (Hashtable) on toinen ratkaisu sanakirjojen rakentamiseen. Lisäksi käytettävänämme on muitakin rakenteellisia tietotyyppejä, joihin tutustumme tarkemmin myöhemmässä vaiheessa kurssia.
 
+## Luokka
+Luokat ovat myös rakenteellisia tietotyyppejä, mutta käsittelemme ne erikseen, koska koko ohjelmointiajattelu C#-ympäristössä perustuu luokkiin ja niiden perusteella luotuihin olioihin. Luokkiin liittyviä metodeja käsitellään erillisellä Wiki-sivulla. Tässä yhteydessä tutustutaan kuitenkin uusien olioiden luonnissa tarvittavaan **olionmuodostimeen** (constructor), joka on osittain jo tullut esille aiemmissa esimerkeissä.
+
 
 ## Muuttujat
 Ohjelmistossa olioiden ominaisuudet ja joissain tilanteissa myös muita tietoja tallennetaan muuttujiin. Yksinkertaisemmissa tulkkeihin perustuvissa ohjelmointikielissä muuttuja luodaan **sijoituslauseessa** määrittelemällä muuttujan nimi ja antamalla sille arvo. Esimerkiksi **Python**-kielessä muuttuja voitaisiin luoda seuraavasti:
