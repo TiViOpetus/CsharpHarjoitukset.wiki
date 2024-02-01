@@ -47,7 +47,7 @@ kurssit = new string[3] {"ohjelmointi", "ohjelmistokehittäjänä toimiminen", "
 arvosanat = new int[3] {5, 5, 4};
 
 // Write element values to the console
-Console.WriteLine("Jonnen " + kurssit[0] + "-kurssin arvosana oli " + arvosanat[0];
+Console.WriteLine("Jonnen " + kurssit[0] + "-kurssin arvosana oli " + arvosanat[0]);
 
 // Change the value of an array
 arvosanat[2] = 5;
