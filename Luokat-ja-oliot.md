@@ -26,3 +26,53 @@ Console.WriteLine(naapuri.etunimi);
 
 // Kutsutaan naapuri-olion Kehu-metodia
 naapuri.Kehu();
+```
+Esimerkissä käytettiin oletuskonstruktoria (default constructor), joka on saman niminen kuin itse luokka. Konstruktori määritellään useimmissa tapauksissa erikseen ja sille annetaan **parametreina** esim. luotavan olion ominaisuuksia.
+
+```csharp
+class Hooman 
+{
+  // Kentät etunimelle ja sukunimelle
+  string etunimi = "Erkki";
+  string sukunimi = "Esimerkki";
+
+  // Konstruktori kahdella parametrilla
+  // Hooman(string enimi, string snimi)
+  {
+    etunimi = enimi;
+    sukunimi = snimi;
+  }
+  
+  // Määritellään Kehu-metodi, huom. metodien nimet isolla alkukirjaimella
+  void Kehu() 
+  {
+    Console.WriteLine("Hyvä koira, hyvä koira!");
+  }  
+}
+```
+Konstruktoreita voidaan määritellä myös useampia: esim. ilman parametreja, yhdellä parametrilla ja kahdella parametrilla. Konstruktori-metodin nimi on aina sama luokan nimi, mutta sulkeiden sisällä olevien parametrien määrä vaihtelee. Tästä mahdollisuudesta käytetään nimitystä konstruktorin ylikirjoitus (constructor overloading).
+
+Useasti konstruktorissa viitataan tulevaan olioon `this`-avainsanalla:
+
+```csharp
+class Hooman 
+{
+  // Kentät etunimelle ja sukunimelle
+  string etunimi = "Erkki";
+  string sukunimi = "Esimerkki";
+
+  // Konstruktori kahdella parametrilla
+  // Hooman(string enimi, string snimi)
+  {
+    this.etunimi = etunimi;
+    this.sukunimi = sukunimi;
+  }
+  
+  // Määritellään Kehu-metodi, huom. metodien nimet isolla alkukirjaimella
+  void Kehu() 
+  {
+    Console.WriteLine("Hyvä koira, hyvä koira!");
+  }  
+}
+```
+Edellisessä esimerkissä parametrin (luokan sisällä voidaan myös käyttää termiä argumentti) nimi saa olla sama kuin ominaisuuden (kentän) nimi, kun käytetään `this`-määrettä. 
