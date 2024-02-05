@@ -37,7 +37,7 @@ class Hooman
   string sukunimi = "Esimerkki";
 
   // Konstruktori kahdella parametrilla
-  // Hooman(string enimi, string snimi)
+  Hooman(string enimi, string snimi)
   {
     etunimi = enimi;
     sukunimi = snimi;
@@ -61,8 +61,8 @@ class Hooman
   string etunimi = "Erkki";
   string sukunimi = "Esimerkki";
 
-  // Konstruktori kahdella parametrilla
-  // Hooman(string enimi, string snimi)
+  // Konstruktori kahdella parametrilla, huom. parametrien nimet
+  Hooman(string etunimi, string sukunimi)
   {
     this.etunimi = etunimi;
     this.sukunimi = sukunimi;
