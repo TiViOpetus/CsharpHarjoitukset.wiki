@@ -76,3 +76,11 @@ class Hooman
 }
 ```
 Edellisessä esimerkissä parametrin (luokan sisällä voidaan myös käyttää termiä argumentti) nimi saa olla sama kuin ominaisuuden (kentän) nimi, kun käytetään `this`-määrettä. 
+
+Kun luokka on määritelty, siitä voidaan luoda olioita:
+
+```csharp
+Hooman toinenNaapuri = new Hooman("Essi", "Esimerkki);
+Console.WriteLine(toinenNaapuri.etunimi);
+toinenNaapuri.Kehu();
+```
