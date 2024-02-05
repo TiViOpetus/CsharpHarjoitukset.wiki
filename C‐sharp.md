@@ -211,5 +211,16 @@ namespace VariableScope {
   }
 }
 ```
+Usein halutaan erikseen vaikuttaa muuttujien näkyvyyteen saantimääreiden (access modifier) avulla. Niitä voidaan käyttää sekä muuttujien että metodien kanssa. Seuraavassa taulukossa ovat tärkeimmät saantimääreet:
+
+| Määre | Muuttujan käyttöalue |
+|---|---|
+`public` | Muuttujaa voidaan käyttää kaikkialla
+`private` | Muuttujaa voidaan käyttää vain saman luokan sisällä
+`protected` | Muuttuja on käytettävissä vain luokan tai luokan perillisen sisältä
+`internal` | Muuttuja on käytettävissä saman assemblyn (`.exe`) sisällä. 
+
+Esim. voimme määritellä kaikkialla käytettävissä olevan muuttujan seuraavasti:
+`public string etunimi = "Jonne"`
 
 
