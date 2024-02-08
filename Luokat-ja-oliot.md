@@ -117,3 +117,27 @@ class CatOwner : Hooman
 Peritytyminen määritellään `:`-operaattorilla. Määritys tehdään muodossa `class Aliluokka : Yliluokka`.
 Jos on tarpeen määritellä konstruktorimetodien periytyminen se tehdään `base`-määreen avulla.
 
+```csharp
+class Hooman 
+{
+  // Kentät etunimelle ja sukunimelle
+  string etunimi = "Erkki";
+  string sukunimi = "Esimerkki";
+
+  // Konstruktori kahdella parametrilla, huom. parametrien nimet
+  Hooman(string etunimi, string sukunimi)
+  {
+    this.etunimi = etunimi;
+    this.sukunimi = sukunimi;
+  }
+
+class DogOwner 
+{
+
+  // Konstruktorissa peritään yliluokan konstruktorin rakenne
+  DogOwner(string etunimimi, string sukunimi) : base(etunimi, sukunimi)
+  {
+  }
+  
+```
+
