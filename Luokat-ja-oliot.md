@@ -140,4 +140,24 @@ class DogOwner
   }
   
 ```
+## Ominaisuudet ja kentät
 
+Luokassa olevia sisäisiä muuttujia, joiden näkyvyys on `private` kutsutaan **kentiksi** field. Ajatuksena on suojata olioiden luokkien ja olioiden käyttämiä muuttujia tahattomalta ylikirjoittamiselta. Niin sanotussa hyvässä ohjelmointitavassa sellaiset muuttujat, joiden arvoja halutaan muutettavan määritellään ominaisuuksiksi. Seuraavassa esimerkissä on `Hooman`-luokkaa määritelty erilliset kentät ja ominaisuudet. Huomaa kirjoitusasu kenttien nimet ovat pienellä ja ominaisuuksien isolla:
+
+```csharp
+class Hooman
+{
+  // Define a field
+  string fullName; 
+  
+  // Define a property for field
+  public string FullName   
+  {
+    // Define a method to get value of fullName field
+    get { return fullName; }   
+    
+    // And a method to set the value of fullName field
+    set { fullName = value; }  
+  }
+}
+```
