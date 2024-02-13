@@ -131,7 +131,7 @@ class Hooman
     this.sukunimi = sukunimi;
   }
 
-class DogOwner 
+class DogOwner : Hooman
 {
 
   // Konstruktorissa peritään yliluokan konstruktorin rakenne
