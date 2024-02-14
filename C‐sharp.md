@@ -67,7 +67,7 @@ Kääntäjästä johtuen vektoreiden koko määritellään etukäteen, jotta tie
 
 Listaa käytettäessä voi määritellä listan jäsenten määrän tai antaa sen määräytyä tarpeen mukaan. Jos jäsenten määrän asettaa alun perin liian pieneksi, kääntäjä osaa kuitenkin kasvattaa listan kokoa automaattisesti. Listaan voidaan lisätä ja siitä poistaa jäseniä `List`-luokan metodien avulla:
 
-```
+```csharp
 // Define and initialize an empty list with 3 items
 List<string> kurssiLista = new List<string>(3);
 
