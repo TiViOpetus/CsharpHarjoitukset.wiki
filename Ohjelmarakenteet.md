@@ -17,3 +17,25 @@ while (counter >= 0)
 Console.WriteLine("And lift off, engines started")
 ```
 Silmukan sisälle voidaan tarvittaessa lisätä `break`- tai `continue`-komento, joiden avulla voidaan keskeyttää silmukan suoritus jonkin muun ehdon täyttyessä.
+
+```csharp
+string correctAnswer = "42";
+            string myAnswer = "?";
+            int counter = 0;
+
+            while (myAnswer != correctAnswer)
+            {
+                Console.WriteLine("Mikä on elämän tarkoitus? ");
+                myAnswer = Console.ReadLine();
+                if (myAnswer == "")
+                {
+                    Console.WriteLine("Päätit sitten jättää leikin kesken.");
+                    break;
+                }
+
+                counter++;
+                Console.WriteLine("Olet vastannut " + counter + " kertaa.");
+
+            }
+            Console.WriteLine("Huh, huh, pääsimpäs pois silmukasta.");
+```
