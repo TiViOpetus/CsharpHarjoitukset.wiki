@@ -156,3 +156,27 @@ switch (weekDay)
         Console.WriteLine("Ei semmosta päivää olekaan!");
 }            
 ```
+
+# Virheenkäsittely
+Virheiden käsittelyssä on oma rakenteensa, jolla ohjelman toimintaa voidaan haarauttaa sen perusteella tapahtuiko virhe vai ei. Seuraavassa esimerkissä on tyypillinen **try-catch-finally**-rakenne. `finally` voidaan tarvittaessa jättää pois, jollei ole tarpeen tehdä mitään toimintoa, joka tarvittaisiin sekä virhetilanteessa että normaalissa tilanteessa. Virheenkäsittelyn tarkoituksena on estää koko sovelluksen kaatuminen johonkin käyttäjästä johtuvaan virheeseen. Seuraavaa esimerkkiä voi testata esimerkiksi syöttämällä painoksi jotain tekstiä.
+
+```csharp
+
+Console.Write("Henkilön paino täysinä kiloina: ");
+string weightStr = Console.ReadLine();
+            
+try
+{
+    int weight = int.Parse(weightStr);
+    Console.WriteLine("Muunnettiin onnistuneesti numeroksi");
+}
+
+catch (Exception ex)
+{
+    Console.WriteLine("Nyt sössit, tuli virheilmoitus: " + ex.Message);
+}
+finally
+{
+    Console.WriteLine("Tää oli täsä ny");
+}
+```
