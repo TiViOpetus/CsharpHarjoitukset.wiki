@@ -20,22 +20,22 @@ Silmukan sisälle voidaan tarvittaessa lisätä `break`- tai `continue`-komento,
 
 ```csharp
 string correctAnswer = "42";
-            string myAnswer = "?";
-            int counter = 0;
+string myAnswer = "?";
+int counter = 0;
 
-            while (myAnswer != correctAnswer)
-            {
-                Console.WriteLine("Mikä on elämän tarkoitus? ");
-                myAnswer = Console.ReadLine();
-                if (myAnswer == "")
-                {
-                    Console.WriteLine("Päätit sitten jättää leikin kesken.");
-                    break;
-                }
+while (myAnswer != correctAnswer)
+{
+    Console.WriteLine("Mikä on elämän tarkoitus? ");
+    myAnswer = Console.ReadLine();
+    if (myAnswer == "")
+        {
+             Console.WriteLine("Päätit sitten jättää leikin kesken.");
+             break;
+        }
 
-                counter++;
-                Console.WriteLine("Olet vastannut " + counter + " kertaa.");
+        counter++;
+        Console.WriteLine("Olet vastannut " + counter + " kertaa.");
 
-            }
-            Console.WriteLine("Huh, huh, pääsimpäs pois silmukasta.");
+}
+Console.WriteLine("Huh, huh, pääsimpäs pois silmukasta.");
 ```
