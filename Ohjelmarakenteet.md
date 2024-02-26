@@ -1,6 +1,9 @@
 # Rakenteellinen ohjelmointi
 Sovelluksissa käytetään toistorakenteita toimintojen toistamiseen ja valintarakenteita, joiden avulla ohjelmaan saadaan erilaisia toiminnallisia haaroja. Seuraavissa esimerkeissä on tärkeimmät rakenteet
 
+# Toistorakenteet
+Ohjelmissa on usein tarvetta toistaa asioita joko tietty määrä tai kunnes jokin ehto täyttyy. Useimmat konsoleisovellukset perustuvat ikuiseen silmukkaan, jossa ohjelman toimintoja toistetaan, kunnes käyttäjä päättää sulkea ohjelman ennalta määritellyllä tavalla.
+
 ## Silmukat
 Toistorakenteita kutsutaan yleisesti silmukoiksi (loop). Silmukat voi olla joko ikuinen tai kertamääräinen. Yleensä silmukoista poistutaan, kun jokin tietty ehto täyttyy.
 
@@ -58,13 +61,13 @@ do
 Edellisessä esimerkissä on syytä huomata, että koska ehto tarkistetaan vasta silmukan jälkeen, myös 10. elefantin säkeistö tulee näkyviin. Loppuehtoinensilmukka suoritetaan aina vähintään kerran. Alkuehtoista ei välttämättä suoriteta kertaakaan, jos ehto täyttyy.
 
 ### For-silmukka
-For-silmukat on tarkoitettu toistamaan toimintoja määrätty kertamäärä tai käymään jonkin tietorakenteen kaikki osat läpi:
+For-silmukat `for` ja `foreach` on tarkoitettu toistamaan toimintoja määrätty kertamäärä tai käymään jonkin tietorakenteen kaikki osat läpi:
 ```csharp
 // Luodaan satunnaislukugeneraattoriobjekti
 Random random = new Random();
 
 int numberOflapses = 10;
-nt[] times = new int[10];
+int[] times = new int[10];
 int totalTime = 0;
 
 // Sijoitetaan kierrosajat vektoriin, indeksi alkaa 0:sta
@@ -85,4 +88,71 @@ foreach (int time in times)
 }
 
 Console.WriteLine("Ja kokonaisaika oli: " + totalTime);
+```
+
+# Valintarakenteet
+Usein on tarve haarauttaa ohjelmaa valintarakenteiden avulla. Yleisimmät valintarakenteet ovat `if`- ja `swich`-rakenteet.
+
+## IF-rakenne
+If rakenne on tarkoitettu tilanteisiin jossa on tyypillisesti vain 2 vaihtoehtoa, mutta tarvittaessa vaihtoehtoja voidaan myös lisätä:
+
+```csharp
+Console.WriteLine("Ja kokonaisaika oli: " + totalTime);
+
+if (totalTime < 550)
+{
+    Console.WriteLine("Tavanomaista parempi kokonaisaika!");
+}
+else if (totalTime < 560)
+{
+    Console.WriteLine("Njaa, ihan tavanomainen aika!");
+}
+else
+{
+     Console.WriteLine("Tarttis mennä kovempaa!");
+}
+
+```
+Edellisessä esimerkissä oli 3 vaihtoehtoa. Jos niitä on enemmän, voi ratkaisuksi ottaa `switch`-rakenteen:
+
+```csharp
+Console.WriteLine("Syitä laiskotteluun, milloin minä olisin työt tehnyt");
+Console.WriteLine("=====================================================");
+Console.WriteLine();
+Console.WriteLine("Mikä viikonpäivä?");
+string weekDay = Console.ReadLine();
+
+switch (weekDay)
+{
+    case "maantantai":
+        Console.WriteLine(weekDay + "na en malttanut");
+        break;
+
+    case "tiistai":
+        Console.WriteLine(weekDay + "na en tietänyt");
+        break;
+
+    case "keskiviikko":
+        Console.WriteLine(weekDay + "na en kerennyt");
+        break;
+
+    case "torstai":
+        Console.WriteLine(weekDay + "na en tohtinut");
+        break;
+
+    case "perjantai":
+        Console.WriteLine(weekDay + "on paha päivä");
+        break;
+
+    case "lauantai":
+        Console.WriteLine(weekDay + "on pyhän aatto");
+        break;
+
+    case "sunnuntai":
+        Console.WriteLine(weekDay + "on suuri juhla");
+        break;
+
+    default:
+        Console.WriteLine("Ei semmosta päivää olekaan!");
+}            
 ```
