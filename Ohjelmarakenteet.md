@@ -39,3 +39,23 @@ while (myAnswer != correctAnswer)
 }
 Console.WriteLine("Huh, huh, pääsimpäs pois silmukasta.");
 ```
+`break`-komento päättää silmukan suorituksen ja siirtyy silmukan jälkeiselle koodiriville. `continue` siirtää suorituksen takaisin silmukan alkuun ja ohittaa silmukan sisällä olevat komennon jälkeiset rivit.
+
+Silmukka voidaan toteuttaa myös loppuehtoisesti:
+
+```csharp
+int number = 1;
+
+do
+{
+   number++;
+   Console.WriteLine(number + " pientä elefanttia marssi näin, aurinkoista tietä eteenpäin");
+   Console.WriteLine(" ja koska matka oli hauska niin, pyysivät he mukaan 1 toverin");
+   Console.WriteLine();
+
+} while (number < 10);
+```
+Edellisessä esimerkissä on syytä huomata, että koska ehto tarkistetaan vasta silmukan jälkeen, myös 10. elefantin säkeistö tulee näkyviin. Loppuehtoinensilmukka suoritetaan aina vähintään kerran. Alkuehtoista ei välttämättä suoriteta kertaakaan, jos ehto täyttyy.
+
+### For-silmukka
+For-silmukat on tarkoitettu toistamaan toimintoja määrätty kertamäärä:
