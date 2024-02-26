@@ -58,4 +58,31 @@ do
 Edellisessä esimerkissä on syytä huomata, että koska ehto tarkistetaan vasta silmukan jälkeen, myös 10. elefantin säkeistö tulee näkyviin. Loppuehtoinensilmukka suoritetaan aina vähintään kerran. Alkuehtoista ei välttämättä suoriteta kertaakaan, jos ehto täyttyy.
 
 ### For-silmukka
-For-silmukat on tarkoitettu toistamaan toimintoja määrätty kertamäärä:
+For-silmukat on tarkoitettu toistamaan toimintoja määrätty kertamäärä tai käymään jonkin tietorakenteen kaikki osat läpi:
+```csharp
+// Luodaan satunnaislukugeneraattoriobjekti
+Random random = new Random();
+
+int numberOflapses = 10;
+nt[] times = new int[10];
+int totalTime = 0;
+
+// Sijoitetaan kierrosajat vektoriin, indeksi alkaa 0:sta
+for (int i = 0; i < numberOflapses; i++)
+{
+   int lapseNumber = i + 1;
+   int time = random.Next(50, 60);
+   Console.WriteLine("Kierros " + lapseNumber + " ajassa " + time);
+   times[i] = time;
+
+}
+
+// Luetaan vektorin kaikki alkiot ja summataan kierrosajat yhteen
+foreach (int time in times)
+{
+   totalTime += time;
+                
+}
+
+Console.WriteLine("Ja kokonaisaika oli: " + totalTime);
+```
