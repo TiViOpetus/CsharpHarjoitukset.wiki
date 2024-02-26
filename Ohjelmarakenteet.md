@@ -14,5 +14,6 @@ while (counter >= 0)
     Console.WriteLine(counter);
     counter--;
 }
-Console.WriteLine("And lift off, engines are go")
+Console.WriteLine("And lift off, engines started")
 ```
+Silmukan sisälle voidaan tarvittaessa lisätä `break`- tai `continue`-komento, joiden avulla voidaan keskeyttää silmukan suoritus jonkin muun ehdon täyttyessä.
