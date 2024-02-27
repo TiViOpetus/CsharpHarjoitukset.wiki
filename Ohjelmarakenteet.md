@@ -154,6 +154,7 @@ switch (weekDay)
 
     default:
         Console.WriteLine("Ei semmosta päivää olekaan!");
+        break;
 }            
 ```
 
