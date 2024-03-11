@@ -99,3 +99,6 @@ namespace Serialisointi
 }
 
 ```
+Esimerkissä ei ole huolehdittu polkumäärityksen avulla siitä, mihin datatiedosto tallentuu. Se löytyy käännöksen jälkeen projektin `bin\Debug`-hakemistosta ja näyttää tekstieditorista katsottuna seuraavalta:
+
+![image](https://github.com/TiViOpetus/CsharpHarjoitukset/assets/24242044/37a7a5ee-8467-4144-976c-d9f85e27d672)
