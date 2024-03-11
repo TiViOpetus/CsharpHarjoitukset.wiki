@@ -84,6 +84,9 @@ namespace Serialisointi
             // Deserialize back to objects see how brackets have been used
             unionMembers = (Employee[])formatter.Deserialize(readStream);
 
+            // Close the stream after reading
+            readStream.Close();
+
             // SHOW SOME DATA
             Console.WriteLine("Lakkolaisia on kaikkiaan " + unionMembers.Length + " työntekijää");
             Console.WriteLine();
