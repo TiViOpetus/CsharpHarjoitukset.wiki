@@ -2,7 +2,7 @@
 Serialisoinnilla (serialization) tarkoitetaan menetelmää, jolla oliot tallennetaan tietokantaan tai tiedostoon. Tiedostoon tallentaminen voidaan tehdä konekielisessä muodossa (binary serialization), rakenteellisena tiedostona (Simple Object Access Protocol, SOAP) joka hyödyntää XML-rakenteita) tai JSON-serialisointina ,jossa hyödynnetään JavaScript Object Notation rakennetta (JSON). Myös tietokantaan tallennus on eräs serialisoinnin muoto.
 
 ## Tallennus konekieliseen muotoon
-Silloin, kun oliosta halutaan tehdä täydellinen levylle tallennettava kopio, käytetään binäärimuotoa. Konsolisovelluksessa tämä edellyttää seuraavien kirjastojen käyttämistä:
+Silloin, kun oliosta halutaan tehdä täydellinen levylle tallennettava kopio, käytetään binäärimuotoa. Konsolisovelluksessa tämä edellyttää `System.IO`,  `System.Runtime.Serialization` ja `System.Runtime.Serialization.Formatters.Binary` kirjastojen käyttämistä. Seuraavassa esimerkissä tehdään serialisointi lakkoon osallistumisesta (tämä saattaa todellisuudessa olla laitonta EU:n tietosuoja-asetuksen vuoksi, esimerkki päivän lakkouutisten innoittamana).
 
 ```csharp
 using System;
